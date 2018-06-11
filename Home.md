@@ -1,4 +1,3 @@
 ## In Progress
 
-### Please see GitBooks: https://shikhirarora.gitbooks.io/karma-simple/content/ 🙂
-
+### Please visit https://karmabot.vlexar.pw 🙂
